@@ -1,0 +1,1 @@
+Classe Filho de [[Entidade]]
