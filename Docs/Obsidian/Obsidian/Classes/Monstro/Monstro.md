@@ -1,3 +1,3 @@
 Classe Filho de [[Entidade]]
 
-![[Pasted image 20251030205604.png]]
+![[Pasted image 20251106184827.png]]
