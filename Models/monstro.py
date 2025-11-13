@@ -3,8 +3,8 @@ from Models.entidade import Entidade
 # region Class Monstro
 class Monstro(Entidade):
     # region Constructor
-    def __init__(self, nome, inteligencia, vida, especie, dano, golpes, magias):
-        super().__init__(nome, vida)
+    def __init__(self, nome, inteligencia, vida, mana, especie, dano, golpes, magias):
+        super().__init__(nome, vida, mana)
         # espera-se que golpes seja um iterável de Golpe (lista)
         self.inteligencia = inteligencia
         self.especie = especie

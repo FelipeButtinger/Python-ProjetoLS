@@ -198,12 +198,57 @@ def exemplo_8_usar_magia_em_monstro():
     except ValueError:
         print("Entrada inválida, digite apenas números.")
 
+def exemplo_9_receber_dano_em_monstro():
+        # Criando algumas magias
+    fogo = Magia("Bola de Fogo", 40, 30, "elemental", 0.5, "Épico", "Explosão de fogo")
+    gelo = Magia("Lança de Gelo", 22, 15, "elemental", 0.75, "Incomum", "Lança congelante")
+    raio = Magia("Raio Concentrado", 55, 40, "elemental", 0.4, "Raro", "Raio elétrico poderoso")
+
+    #criando armas
+    
+    espada = Arma("Espada curta", 8, 3, 0.1, 1, "Comum", "Espada básica")
+    couraça = Armadura("Couraça leve", 0, 5, 1, "Comum", "Armadura leve")
+    # Criando humano com essas magias
+    humano = Humano("Milo", 80, 4, 120, None, espada, couraça, [fogo, gelo, raio])
+
+    manaAtual = humano.get_mana
+    # Listando magias do humano
+    print(f"Magias de {humano.get_nome()}:")
+    for i, magia in enumerate(humano.get_magias(), start=1):
+        print(f"{i} - {magia.get_nome()} (Dano: {magia.get_dano()})")
+
+    # Escolhendo magia
+    try:
+        escolha = int(input("\nEscolha uma magia pelo número: "))
+        lista_magias = humano.get_magias()
+
+        if escolha < 1 or escolha > len(lista_magias):
+            print("Escolha inválida!")
+            return
+
+        magia_usada = lista_magias[escolha - 1]
+
+        mana_atual = humano.get_mana
+        mana_magia = 
+        dano = magia_usada.get_dano()
+
+        print(f"\n{humano.get_nome()} usou {magia_usada.get_nome()} causando {dano} de dano!")
+
+        # Aplicando o dano ao monstro
+        vida_atual = monstro.get_vida()
+        monstro.set_vida(vida_atual - dano)
+
+        # Vida não pode ficar abaixo de 0 (opcional, mas seguro)
+        if monstro.get_vida() < 0:
+            monstro.set_vida(0)
+
+        print(f"Vida atual do monstro {monstro.get_nome()}: {monstro.get_vida()}\n")
+
+    except ValueError:
+        print("Entrada inválida, digite apenas números.")
+    print(humano.get_vida())
+    humano.receber_dano(10)
+    print(humano.get_vida())
+
 if __name__ == "__main__":
-    exemplo_1_construtor_com_magias()
-    exemplo_2_adicionar_magia_via_set()
-    exemplo_3_adicionar_magia_manipulando_lista_direta()
-    exemplo_4_acessar_metodo_de_magia_via_humano()
-    exemplo_5_monstro_com_multiplos_golpes_e_magias()
-    exemplo_6_substituir_lista_de_magias_por_nova()
-    exemplo_7_escolher_magia()
-    exemplo_8_usar_magia_em_monstro()
+    exemplo_9_receber_dano_em_monstro()
