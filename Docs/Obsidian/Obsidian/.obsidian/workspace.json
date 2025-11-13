@@ -16,9 +16,9 @@
               "state": {
                 "file": "Canva-Principal.canvas",
                 "viewState": {
-                  "x": 1469.0927513554439,
-                  "y": -146.82189636733966,
-                  "zoom": -1.3333333333333333
+                  "x": 569.3462282799142,
+                  "y": 331.2487549672319,
+                  "zoom": -1.9999999999999993
                 }
               },
               "pinned": true,
@@ -80,8 +80,7 @@
               "title": "Arma"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -229,8 +228,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "2ae628eb48297800",
+  "active": "f4e9eaef70e57436",
   "lastOpenFiles": [
+    "Classes/Armadura/Armadura.md",
+    "Classes/Arma/Arma.md",
     "Classes/Golpe/Pasted image 20251106184928.png",
     "Classes/Magia/Pasted image 20251106184733.png",
     "Classes/Armadura/Pasted image 20251106185040.png",
@@ -239,8 +240,6 @@
     "Classes/Entidade/Pasted image 20251030203747.png",
     "Classes/Monstro/Pasted image 20251106184827.png",
     "Canva-Principal.canvas",
-    "Classes/Arma/Arma.md",
-    "Classes/Armadura/Armadura.md",
     "Classes/Entidade/Entidade.md",
     "Classes/Entidade/Pasted image 20251030203958.png",
     "Classes/Golpe/Golpe.md",

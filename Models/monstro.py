@@ -1,0 +1,51 @@
+from Models.entidade import Entidade
+
+# region Class Monstro
+class Monstro(Entidade):
+    # region Constructor
+    def __init__(self, nome, inteligencia, vida, especie, dano, golpes, magias):
+        super().__init__(nome, vida)
+        # espera-se que golpes seja um iterável de Golpe (lista)
+        self.inteligencia = inteligencia
+        self.especie = especie
+        self.dano = dano
+        # converter para lista para garantir comportamento de coleção
+        self.golpes = list(golpes) if golpes is not None else []
+        # converter para lista para garantir comportamento de coleção
+        self.magias = list(magias) if magias is not None else []
+    # endregion Constructor
+
+    # region Getters
+    def get_inteligencia(self):
+        return self.inteligencia
+
+    def get_especie(self):
+        return self.especie
+
+    def get_dano(self):
+        return self.dano
+
+    def get_golpes(self):
+        return self.golpes
+
+    def get_magias(self):
+        return self.magias
+    # endregion Getters
+
+    # region Setters
+    def set_inteligencia(self, inteligencia):
+        self.inteligencia = inteligencia
+
+    def set_especie(self, especie):
+        self.especie = especie
+
+    def set_dano(self, dano):
+        self.dano = dano
+
+    def set_golpes(self, golpes):
+        self.golpes = list(golpes) if golpes is not None else []
+
+    def set_magias(self, magias):
+        self.magias = list(magias) if magias is not None else []
+    # endregion Setters
+# endregion Class Monstro
