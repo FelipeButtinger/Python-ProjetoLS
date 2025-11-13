@@ -16,9 +16,9 @@
               "state": {
                 "file": "Canva-Principal.canvas",
                 "viewState": {
-                  "x": 1291.6538791209646,
-                  "y": -795.4485522659052,
-                  "zoom": -1.6666666666666665
+                  "x": 1469.0927513554439,
+                  "y": -146.82189636733966,
+                  "zoom": -1.3333333333333333
                 }
               },
               "pinned": true,
@@ -65,8 +65,23 @@
               "icon": "lucide-image",
               "title": "Pasted image 20251106185051"
             }
+          },
+          {
+            "id": "2ae628eb48297800",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classes/Arma/Arma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Arma"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -214,25 +229,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "f4e9eaef70e57436",
+  "active": "2ae628eb48297800",
   "lastOpenFiles": [
+    "Classes/Golpe/Pasted image 20251106184928.png",
+    "Classes/Magia/Pasted image 20251106184733.png",
+    "Classes/Armadura/Pasted image 20251106185040.png",
     "Classes/Arma/Pasted image 20251106185051.png",
+    "Classes/Humano/Pasted image 20251106184948.png",
+    "Classes/Entidade/Pasted image 20251030203747.png",
+    "Classes/Monstro/Pasted image 20251106184827.png",
+    "Canva-Principal.canvas",
     "Classes/Arma/Arma.md",
     "Classes/Armadura/Armadura.md",
-    "Classes/Armadura/Pasted image 20251106185040.png",
     "Classes/Entidade/Entidade.md",
     "Classes/Entidade/Pasted image 20251030203958.png",
-    "Classes/Entidade/Pasted image 20251030203747.png",
-    "Classes/Humano/Pasted image 20251106184948.png",
-    "Classes/Golpe/Pasted image 20251106184928.png",
     "Classes/Golpe/Golpe.md",
     "Classes/Humano/Humano.md",
-    "Classes/Magia/Pasted image 20251106184733.png",
     "Classes/Monstro/Monstro.md",
-    "Classes/Monstro/Pasted image 20251106184827.png",
     "Classes/Golpe/Pasted image 20251030205554.png",
     "Classes/Monstro/Pasted image 20251030205604.png",
-    "Canva-Principal.canvas",
     "Classes/Armadura",
     "Classes/Untitled.md",
     "Classes/Golpe",
