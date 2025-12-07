@@ -6,6 +6,7 @@ class Monstro(Entidade):
     def __init__(self, nome, inteligencia, vida, mana, especie, dano, golpes, magias):
         super().__init__(nome, vida, mana)
         # espera-se que golpes seja um iterável de Golpe (lista)
+        mana_maxima = mana
         self.inteligencia = inteligencia
         self.especie = especie
         self.dano = dano
@@ -30,6 +31,12 @@ class Monstro(Entidade):
 
     def get_magias(self):
         return self.magias
+    
+    def get_info(self):
+        return(
+            f"{self.nome} o {self.especie}\n"
+            f"Vida: {self.vida}"
+        )
     # endregion Getters
 
     # region Setters
@@ -48,4 +55,10 @@ class Monstro(Entidade):
     def set_magias(self, magias):
         self.magias = list(magias) if magias is not None else []
     # endregion Setters
+
+    def receber_dano(self, danoRecebido):
+        self.vida -= danoRecebido
+        if self.vida < 0:
+            self.vida = 0
+        return self.vida
 # endregion Class Monstro

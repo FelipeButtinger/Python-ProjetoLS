@@ -42,4 +42,7 @@ class Golpe:
     def set_usos(self, usos):
         self.usos = usos
     # endregion Setters
+
+    def usar(self):
+        self.usos -1
 # endregion Class Golpe

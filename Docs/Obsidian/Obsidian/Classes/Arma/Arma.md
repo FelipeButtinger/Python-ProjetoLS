@@ -1,5 +1,6 @@
-Categoria: Determina o tipo da arma, leve, mágica etc..
+ Categoria: Determina o tipo da arma, leve, mágica etc..
 1 = Mágica
+	É a única categoria que incrementa o dano da magia
 2 = Arma leve
 3 = Arma média
 4 = Arma pesada

@@ -27,7 +27,7 @@
             }
           },
           {
-            "id": "c108e68430323173",
+            "id": "00640d2cad77b2c9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -38,6 +38,20 @@
               },
               "icon": "lucide-file",
               "title": "Armadura"
+            }
+          },
+          {
+            "id": "5ccf3e9f5ddec356",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Classes/Arma/Arma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Arma"
             }
           },
           {
@@ -80,7 +94,8 @@
               "title": "Arma"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -228,32 +243,32 @@
       "bases:Create new base": false
     }
   },
-  "active": "f4e9eaef70e57436",
+  "active": "5ccf3e9f5ddec356",
   "lastOpenFiles": [
     "Classes/Armadura/Armadura.md",
     "Classes/Arma/Arma.md",
+    "Classes/Golpe/Golpe.md",
+    "Classes/Classe/Pasted image 20251106184759.png",
+    "Classes/Classe/Classe.md",
+    "Classes/Magia/Magia.md",
+    "Classes/Arma/Pasted image 20251106185051.png",
     "Classes/Golpe/Pasted image 20251106184928.png",
     "Classes/Magia/Pasted image 20251106184733.png",
     "Classes/Armadura/Pasted image 20251106185040.png",
-    "Classes/Arma/Pasted image 20251106185051.png",
     "Classes/Humano/Pasted image 20251106184948.png",
     "Classes/Entidade/Pasted image 20251030203747.png",
     "Classes/Monstro/Pasted image 20251106184827.png",
     "Canva-Principal.canvas",
     "Classes/Entidade/Entidade.md",
     "Classes/Entidade/Pasted image 20251030203958.png",
-    "Classes/Golpe/Golpe.md",
     "Classes/Humano/Humano.md",
     "Classes/Monstro/Monstro.md",
     "Classes/Golpe/Pasted image 20251030205554.png",
-    "Classes/Monstro/Pasted image 20251030205604.png",
     "Classes/Armadura",
     "Classes/Untitled.md",
     "Classes/Golpe",
     "Misc/-  Batalha em turnos --            bizarra           -.md",
     "Misc",
-    "Classes/Magia/Magia.md",
-    "Classes/Classe/Classe.md",
     "Classes/Arma",
     "Classes/Magia",
     "Classes/Classe",

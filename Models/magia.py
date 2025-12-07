@@ -1,13 +1,11 @@
 # region Class Magia
 class Magia:
     # region Constructor
-    def __init__(self, nome, dano, mana, tipo, chanceAcerto, raridade, descricao):
+    def __init__(self, nome, dano, mana, chanceAcerto, descricao):
         self.nome = nome
         self.dano = dano
         self.mana = mana
-        self.tipo = tipo
         self.chanceAcerto = chanceAcerto
-        self.raridade = raridade
         self.descricao = descricao
     # endregion Constructor
 
@@ -21,17 +19,20 @@ class Magia:
     def get_mana(self):
         return self.mana
 
-    def get_tipo(self):
-        return self.tipo
-
     def get_chanceAcerto(self):
         return self.chanceAcerto
 
-    def get_raridade(self):
-        return self.raridade
-
     def get_descricao(self):
         return self.descricao
+    
+    def get_info(self):
+        return(
+            f"Nome: {self.nome}\n"
+            f"Dano: {self.dano}\n"
+            f"Mana necessária: {self.mana}\n"
+            f"Chance de acerto: {self.chanceAcerto}\n"
+            f"Descrição: {self.descricao}"
+        )
     # endregion Getters
 
     # region Setters
@@ -49,9 +50,6 @@ class Magia:
 
     def set_chanceAcerto(self, chanceAcerto):
         self.chanceAcerto = chanceAcerto
-
-    def set_raridade(self, raridade):
-        self.raridade = raridade
 
     def set_descricao(self, descricao):
         self.descricao = descricao

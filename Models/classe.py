@@ -32,6 +32,15 @@ class Classe:
 
     def get_categoriasArmaduras(self):
         return self.categoriasArmaduras
+    
+    def get_info(self):
+        return (
+            f"Classe: {self.nome}\n"
+            f"Força: {self.forca}\n"
+            f"Vida: {self.vidaMaxima}\n"
+            f"Mana: {self.manaMaxima}\n"
+            f"Inteligência: {self.inteligencia}"
+        )
     # endregion Getters
 
     # region Setters

@@ -1,13 +1,12 @@
 # region Class Arma
 class Arma:
     # region Constructor
-    def __init__(self, nome, dano, defesa, chanceCritico, categoria, raridade, descricao):
+    def __init__(self, nome, dano, defesa, chanceCritico, categoria, descricao):
         self.nome = nome
         self.dano = dano
         self.defesa = defesa
         self.chanceCritico = chanceCritico
         self.categoria = categoria
-        self.raridade = raridade
         self.descricao = descricao
     # endregion Constructor
 
@@ -27,11 +26,17 @@ class Arma:
     def get_categoria(self):
         return self.categoria
 
-    def get_raridade(self):
-        return self.raridade
-
     def get_descricao(self):
         return self.descricao
+    
+    def get_info(self):
+        return (
+            f"Nome: {self.nome}\n"
+            f"Dano: {self.dano}\n"
+            f"Defesa: {self.defesa}\n"
+            f"Chance de crítico: {self.chanceCritico}\n"
+            f"Descrição: {self.descricao}"
+        )
     # endregion Getters
 
     # region Setters
@@ -49,9 +54,6 @@ class Arma:
 
     def set_categoria(self, categoria):
         self.categoria = categoria
-
-    def set_raridade(self, raridade):
-        self.raridade = raridade
 
     def set_descricao(self, descricao):
         self.descricao = descricao

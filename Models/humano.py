@@ -3,23 +3,17 @@ from Models.entidade import Entidade
 # region Class Humano
 class Humano(Entidade):
     # region Constructor
-    def __init__(self, nome, vida, mana, nivel, dinheiro, classe, arma, armadura, magias):
-        super().__init__(nome, vida)
-        self.nivel = nivel
-        self.dinheiro = dinheiro
-        self.classe = classe
-        self.arma = arma
-        self.armadura = armadura
-        self.magias = list(magias) if magias is not None else []
+    def __init__(self, nome, vida, mana, consumiveis):
+        super().__init__(nome, vida, mana)
+        self.consumiveis = consumiveis
+
+        self.classe = None
+        self.arma = None
+        self.armadura = None
+        self.magias = []
     # endregion Constructor
 
     # region Getters
-    def get_nivel(self):
-        return self.nivel
-
-    def get_dinheiro(self):
-        return self.dinheiro
-
     def get_classe(self):
         return self.classe
 
@@ -31,15 +25,40 @@ class Humano(Entidade):
 
     def get_magias(self):
         return self.magias
+    
+    def get_consumiveis(self):
+        return self.consumiveis
+
+    def get_info(self):
+        return (
+            f"Nome: {self.nome}\n"
+            f"Vida: {self.vida}\n"
+            f"Mana: {self.mana}\n"
+            f"Nível: {self.nivel}\n"
+            f"Dinheiro: {self.dinheiro}"
+        )
+    
+    def get_full_info(self):
+        vidaAtual = str(self.vida) + "/" + str(self.classe.get_vidaMaxima())
+        manaAtual = str(self.mana) + "/" + str(self.classe.get_manaMaxima())
+        ataque_total = self.classe.get_forca() + self.armadura.get_dano() + self.arma.get_dano()
+        defesa_total = self.armadura.get_defesa() + self.arma.get_defesa()
+
+        return(
+            f"Nome: {self.nome}\n"
+            f"Vida: {vidaAtual}\n"
+            f"Mana: {manaAtual}\n"
+            f"Ataque total: {ataque_total}\n"
+            f"Defesa total: {defesa_total}\n"
+            f"---------------------------\n"
+            f"Arma:\n {self.arma.get_info()}\n"
+            f"---------------------------\n"
+            f"Armadura:\n {self.armadura.get_info()}\n"
+        )
+        
     # endregion Getters
 
     # region Setters
-    def set_nivel(self, nivel):
-        self.nivel = nivel
-
-    def set_dinheiro(self, dinheiro):
-        self.dinheiro = dinheiro
-
     def set_classe(self, classe):
         self.classe = classe
 
@@ -51,6 +70,10 @@ class Humano(Entidade):
 
     def set_magias(self, magias):
         self.magias = list(magias) if magias is not None else []
+    
+    def set_consumiveis(self,consumiveis):
+        self.consumiveis = list(consumiveis) if consumiveis is not None else []
+
     # endregion Setters
 
     def receber_dano(self, dano_recebido):
@@ -66,7 +89,7 @@ class Humano(Entidade):
 
         # dano totalmente mitigado
         if defesa >= dano_recebido:
-            return "Sua defesa bloqueou todo o dano!"
+            return defesa
 
         # dano real recebido
         dano_final = dano_recebido - defesa
@@ -76,10 +99,20 @@ class Humano(Entidade):
         if self.vida < 0:
             self.vida = 0
 
-        return f"Dano recebido: {dano_final}. Vida atual: {self.vida}"
+        return defesa
 
     def receber_classe(self, classe):
         self.classe = classe
         self.vida = classe.get_vidaMaxima()
         self.mana = classe.get_manaMaxima()
+
+    def receber_magia(self, nova_magia):
+        self.magias.append(nova_magia)
+
+    def recuperar_mana_basico(self):
+        #recuperação de mana ao não usar magias
+        mana_max = self.classe.get_manaMaxima()
+        self.mana += 20
+        if self.mana > mana_max:
+            self.mana = mana_max
 # endregion Class Humano
