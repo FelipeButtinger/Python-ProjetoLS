@@ -61,4 +61,11 @@ class Monstro(Entidade):
         if self.vida < 0:
             self.vida = 0
         return self.vida
+    
+    def recuperar_mana_basico(self):
+        #recuperação de mana ao não usar magias
+        mana_max = self.classe.get_manaMaxima()
+        self.mana += 15
+        if self.mana > mana_max:
+            self.mana = mana_max
 # endregion Class Monstro

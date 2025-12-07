@@ -51,7 +51,7 @@ Classe4 = Classe(nome="Druida",
                  manaMaxima=110,
                  inteligencia=6,
                  categoriasArmas=[1,5,3],
-                 categoriasArmaduras=[1,5,3])
+                 categoriasArmaduras=[1,3])
 lista_classes.append(Classe4)
 
 Classe5 = Classe(nome="Tanque",
@@ -66,58 +66,70 @@ lista_classes.append(Classe5)
 
 lista_armas = []
 #region Armas
-Arma1 = Arma("Varinha", 5, 1, 0.20, 1, 1, "Varinha básica amplificadora de magia.")
+Arma1 = Arma("Varinha", 5, 1, 0.20, 1, "Varinha básica amplificadora de magia.")
 lista_armas.append(Arma1)
 
-Arma2 = Arma("Adaga leve", 6, 1, 0.15, 2, 1, "Perfeita para ataques rápidos.")
+Arma2 = Arma("Adaga leve", 6, 1, 0.25, 2, "Perfeita para ataques rápidos.")
 lista_armas.append(Arma2)
 
-Arma3 = Arma("Espada curta", 9, 2, 0.12, 3, 1, "Espada equilibrada e confiável.")
+Arma3 = Arma("Espada curta", 9, 2, 0.12, 3, "Espada equilibrada e confiável.")
 lista_armas.append(Arma3)
 
-Arma4 = Arma("Alabarda robusta", 11, 1, 0.07, 4, 1, "Pesada, porém letal.")
+Arma4 = Arma("Alabarda robusta", 11, 1, 0.07, 4, "Pesada, porém letal.")
 lista_armas.append(Arma4)
 
-Arma5 = Arma("Manoplas rúnicas", 7, 3, 0.08, 5, 1, "As runas brilham com magia interna.")
+Arma5 = Arma("Manoplas rúnicas", 7, 3, 0.08, 5, "As runas brilham com magia interna.")
 lista_armas.append(Arma5)
+
+Arma6 = Arma("Tomo da proteção", 1, 5, 0.6, 1, "Um tomo mágico imbuído com magia de proteção")
+lista_armas.append(Arma6)
+
+Arma7 = Arma("Estilingue", 7, 0, 0.15, 2, "Estilingue que atira esferas de metal")
+lista_armas.append(Arma7)
 #endregion armas
 
 lista_armaduras = []
 #region Armaduras
-Armadura1 = Armadura("Manto Arcano", 3, 5, 1, 1, "Manto leve com proteção mágica.")
+Armadura1 = Armadura("Manto Arcano", 3, 5, 1, "Manto leve com proteção mágica.")
 lista_armaduras.append(Armadura1)
 
-Armadura2 = Armadura("Couro endurecido", 1, 7, 2, 1, "Pele tratada oferecendo mobilidade e defesa.")
+Armadura2 = Armadura("Couro endurecido", 1, 7, 2, "Pele tratada oferecendo mobilidade e defesa.")
 lista_armaduras.append(Armadura2)
 
-Armadura3 = Armadura("Malha reforçada", 2, 8, 3, 1, "Boa defesa sem perda total de mobilidade.")
+Armadura3 = Armadura("Malha reforçada", 2, 8, 3, "Boa defesa sem perda total de mobilidade.")
 lista_armaduras.append(Armadura3)
 
-Armadura4 = Armadura("Placas médias", -2, 10, 4, 1, "Muito protetora, porém pesada.")
+Armadura4 = Armadura("Placas médias", -2, 10, 4, "Muito protetora, porém pesada.")
 lista_armaduras.append(Armadura4)
 
-Armadura5 = Armadura("Gambeson espiritual", 5, 5, 5, 1, "Tecidos místicos que amplificam magia.")
+Armadura5 = Armadura("Gambeson espiritual", 5, 5, 5, "Tecidos místicos que amplificam magia.")
 lista_armaduras.append(Armadura5)
+
+Armadura6 = Armadura("Capa mágica", 1, 7, 1, "Capa com runas de proteção")
+lista_armaduras.append(Armadura6)
+
+Armadura7 = Armadura("sobretudo leve", 4, 4, 2, "Sobretudo leve que facilita mobilidade e ataque.")
+lista_armaduras.append(Armadura7)
 #endregion
 
 #region Magias
-Magia1  = Magia("Bola de Fogo",       22, 17, 0.68, 1, "Uma esfera flamejante explosiva.")
-Magia2  = Magia("Raio Arcano",        17, 13, 0.82, 1, "Feixe preciso de energia arcana.")
-Magia3  = Magia("Seta Sombria",       14, 10, 0.88, 1, "Projétil sombrio de rápida execução.")
-Magia4  = Magia("Lança de Gelo",      25, 20, 0.60, 1, "Gelo afiado que perfura o alvo.")
-Magia5  = Magia("Explosão Arcana",    30, 25, 0.45, 1, "Explosão instável de energia pura.")
-Magia6  = Magia("Chama Fantasma",     12,  8, 0.95, 1, "Fogo etéreo extremamente preciso.")
-Magia7  = Magia("Punho Etéreo",       18, 15, 0.72, 1, "Impacto mágico de curto alcance.")
-Magia8  = Magia("Flecha Elétrica",    20, 14, 0.78, 1, "Descarga elétrica veloz.")
-Magia9  = Magia("Impacto Terreno",    28, 22, 0.55, 1, "Golpe energético que treme o chão.")
-Magia10 = Magia("Orbe Místico",       16, 12, 0.85, 1, "Orbe que segue lentamente o alvo.")
-Magia11 = Magia("Vinha Espreitante",  21, 15, 0.70, 1, "Raízes atacam de surpresa.")
-Magia12 = Magia("Rajada Lunar",       17, 11, 0.84, 1, "Energia suave porém precisa.")
-Magia13 = Magia("Explosão Selvagem",  27, 21, 0.50, 1, "Força bruta da natureza.")
-Magia14 = Magia("Golpe Retumbante",   23, 18, 0.60, 1, "O som da pancada ecoa no ar.")
-Magia15 = Magia("Grito de Guerra",    15, 10, 0.90, 1, "Ataque sonoro certeiro.")
-Magia16 = Magia("Colisão Brutal",     32, 26, 0.40, 1, "Investida brutal e arriscada.")
-Magia17 = Magia("Murro de Pedra",     18, 12, 0.75, 1, "Golpe físico com reforço mágico.")
+Magia1  = Magia("Bola de Fogo",       22, 17, 0.68, "Uma esfera flamejante explosiva.")
+Magia2  = Magia("Raio Arcano",        17, 13, 0.82, "Feixe preciso de energia arcana.")
+Magia3  = Magia("Seta Sombria",       14, 10, 0.88, "Projétil sombrio de rápida execução.")
+Magia4  = Magia("Lança de Gelo",      25, 20, 0.60, "Gelo afiado que perfura o alvo.")
+Magia5  = Magia("Explosão Arcana",    30, 25, 0.45, "Explosão instável de energia pura.")
+Magia6  = Magia("Chama Fantasma",     12,  8, 0.95, "Fogo etéreo extremamente preciso.")
+Magia7  = Magia("Punho Etéreo",       18, 15, 0.72, "Impacto mágico de curto alcance.")
+Magia8  = Magia("Flecha Elétrica",    20, 14, 0.78, "Descarga elétrica veloz.")
+Magia9  = Magia("Impacto Terreno",    28, 22, 0.55, "Golpe energético que treme o chão.")
+Magia10 = Magia("Orbe Místico",       16, 12, 0.85, "Orbe que segue lentamente o alvo.")
+Magia11 = Magia("Vinha Espreitante",  21, 15, 0.70, "Raízes atacam de surpresa.")
+Magia12 = Magia("Rajada Lunar",       17, 11, 0.84, "Energia suave porém precisa.")
+Magia13 = Magia("Explosão Selvagem",  27, 21, 0.50, "Força bruta da natureza.")
+Magia14 = Magia("Golpe Retumbante",   23, 18, 0.60, "O som da pancada ecoa no ar.")
+Magia15 = Magia("Grito de Guerra",    15, 10, 0.90, "Ataque sonoro certeiro.")
+Magia16 = Magia("Colisão Brutal",     32, 26, 0.40, "Investida brutal e arriscada.")
+Magia17 = Magia("Murro de Pedra",     18, 12, 0.75, "Golpe físico com reforço mágico.")
 
 #Esse dicionário distribui as magias por classe.
 #A existência dele facilita para não precisar armazenar as magias nas classes e sim no Humano.
@@ -176,24 +188,24 @@ lista_monstros = []
 #region monstros
 Monstro1 = Monstro("Haffe", 3, 160, 70, "Esqueleto", 6,
                    [Golpe_Haffe_1, Golpe_Haffe_2, Golpe_Haffe_3],
-                   [Magia("Seta Sombria", 15, 10, 0.80, 1, "")])
+                   [Magia("Seta Sombria", 15, 10, 0.80, "")])
 lista_monstros.append(Monstro1)
 
 Monstro2 = Monstro("OverCrawl", 1, 210, 40, "Wyvern", 10,
                    [Golpe_OverCrawl_1, Golpe_OverCrawl_2],
-                   [Magia("Bola de Fogo", 23, 17, 0.68, 1, "")])
+                   [Magia("Bola de Fogo", 23, 17, 0.68, "")])
 lista_monstros.append(Monstro2)
 
 Monstro3 = Monstro("Campbell", 4, 230, 80, "Minotauro", 9,
                    [Golpe_Campbell_1, Golpe_Campbell_2, Golpe_Campbell_3],
-                   [Magia("Impacto Terreno", 26, 22, 0.55, 1, "")])
+                   [Magia("Impacto Terreno", 26, 22, 0.55, "")])
 lista_monstros.append(Monstro3)
 #endregion
 
 #region consumíveis
-pagina = Consumivel("Página de pergaminho", 22, "A página de um pergaminho de cura antigo que foi perdido")
-pocao = Consumivel("Poção de cura", 35, "Poção de cura básica, criada a partir do sangue de monstros alados")
-rampage = Consumivel("Rampage", 60, "Droga sintética criada a partir da medula óssea de um dragão")
+pagina = Consumivel("Página de pergaminho", 30, "A página de um pergaminho de cura antigo que foi perdido")
+pocao = Consumivel("Poção de cura", 45, "Poção de cura básica, criada a partir do sangue de monstros alados")
+rampage = Consumivel("Rampage", 75, "Droga sintética criada a partir da medula óssea de um dragão")
 #endregion consumíveis
 
 #region seleção de classe
@@ -228,9 +240,8 @@ def Filtrar_Armas():
     armasFiltradas = []
 
     categoriasPermitidas = Jogador.get_classe().get_categoriasArmas()
-    nivelJogador = Jogador.get_nivel()
     for arma in lista_armas:
-        if arma.get_categoria() in categoriasPermitidas and arma.get_raridade() == nivelJogador:
+        if arma.get_categoria() in categoriasPermitidas:
             armasFiltradas.append(arma)
 
     
@@ -270,10 +281,9 @@ def Filtrar_Armaduras():
     armadurasFiltradas = []
 
     categoriasPermitidas = Jogador.get_classe().get_categoriasArmaduras()
-    nivelJogador = Jogador.get_nivel()
 
     for armadura in lista_armaduras:
-        if armadura.get_categoria() in categoriasPermitidas and armadura.get_raridade() == nivelJogador:
+        if armadura.get_categoria() in categoriasPermitidas:
             armadurasFiltradas.append(armadura)
 
     return armadurasFiltradas
@@ -323,7 +333,7 @@ def Distribuir_Magias():
 
 nomeJogador = input("Insira o nome do jogador\n")
 
-Jogador = Humano(nome = nomeJogador,vida=100, mana=100, nivel = 1, dinheiro=0, consumiveis=[pagina,pocao,rampage])
+Jogador = Humano(nome = nomeJogador,vida=100, mana=100, consumiveis=[pagina,pocao,rampage])
 
 Escolher_Classe()
 
@@ -353,7 +363,7 @@ def Usar_Consumivel():
         consumiveis = Jogador.get_consumiveis()
 
         if len(consumiveis) == 0:
-            print("\n⚠ Você não possui consumíveis.")
+            print("\n---Você não possui consumíveis.---")
             return False
         
         Listar_Consumiveis()
@@ -367,7 +377,7 @@ def Usar_Consumivel():
             if 1 <= escolha <= len(consumiveis):
                 item = consumiveis[escolha - 1]
 
-                # aplicar cura
+                # Aplicar cura
                 cura = item.get_cura()
                 vida_max = Jogador.classe.get_vidaMaxima()
 
@@ -375,10 +385,11 @@ def Usar_Consumivel():
                 if Jogador.vida > vida_max:
                     Jogador.vida = vida_max
 
-                # remover consumível do inventário
+                # Remove consumível para não poder usar de novo
                 consumiveis.pop(escolha - 1)
 
-                print(f"\n❤️ Você usou {item.get_nome()} e recuperou {cura} de vida!")
+                print(f"\n---Você usou {item.get_nome()} e recuperou {cura} de vida!---")
+                #recupera mana por não usar magia
                 Jogador.recuperar_mana_basico()
                 return True
 
@@ -389,34 +400,34 @@ def Usar_Consumivel():
 #endregion Consumível
 
 def Ataque_Basico(monstro):
-    # 1 - Recuperar 20 de mana
+    # Recupera mana por não usar magia
     Jogador.recuperar_mana_basico()
 
-    # 2 - Dano base
+    # Calcular o dano com força da classe + dano da arma + dano da armadura
     dano = (
         Jogador.classe.get_forca()
         + Jogador.get_arma().get_dano()
         + Jogador.get_armadura().get_dano()
     )
 
-    # 3 - Crítico
+    # Testa se será crítico
     chance_crit = Jogador.get_arma().get_chanceCritico()
-    chance_crit += Jogador.classe.get_inteligencia() * 0.02  # bônus igual magia
+    chance_crit += Jogador.classe.get_inteligencia() * 0.02  # Aumenta a chance do crítico pra cada ponto de inteligência da classe
 
     critico = False
     if random.random() < chance_crit:
         critico = True
         dano *= 2
 
-    # 4 - Aplicar dano
+    # Aplica o dano
     monstro.receber_dano(dano)
 
     if critico:
-        print(f"\nCRÍTICO! Você causou {dano} de dano!")
+        print(f"\n---CRÍTICO! Você causou {dano} de dano!---")
     else:
-        print(f"\n⚔ Você causou {dano} de dano!")
+        print(f"\n---Você causou {dano} de dano!---")
 
-    print("🔵 Você recuperou 20 de mana!")
+    print("--- Você recuperou 20 de mana! ---")
     return True
 
 def Escolher_Magia(monstro):
@@ -438,19 +449,20 @@ def Escolher_Magia(monstro):
             if 1 <= escolha <= len(magias):
                 magia = magias[escolha - 1]
 
+                #captura dados de mana para verificar
                 mana_atual = Jogador.get_mana()
                 mana_necessaria = magia.get_mana()
 
-                # valida mana
+                # vValida se o jogador tem mana suficiente para usar a magia.
                 if mana_atual < mana_necessaria:
-                    print("\n⚠ Mana insuficiente!")
+                    print("\n* Mana insuficiente! *")
                     continue
 
-                # A inteligência da classe aumenta a chance de acerto
+                # A inteligência da classe aumenta a chance de acerto da magia
                 chance_acerto = (magia.get_chanceAcerto()) + (Jogador.classe.get_inteligencia() * 0.02)
                 if random.random() > chance_acerto:
                     Jogador.set_mana(mana_atual - mana_necessaria)
-                    print("\n❌ A magia errou o alvo!")
+                    print("\n*** A magia errou o alvo! ***")
                     return True
 
                 # dano base
@@ -481,28 +493,25 @@ def Escolher_Magia(monstro):
             print("Digite apenas números.")
 #endregion Ações jogador
 
-
 #region Ações Monstro
 def Turno_Monstro(monstro):
-    print(f"\n🐲 Turno de {monstro.get_nome()}!")
+    print(f"\n---Turno de {monstro.get_nome()}!")
 
     tentativas = 0
 
-    while tentativas < 10:  # impede loop infinito
+    while tentativas < 10:  # Impede que o monstro fique infinitamente pensando no que fazer
         tentativas += 1
         
         escolha = random.randint(0, 1)  # 0 = golpe, 1 = magia
 
-        # -----------------------------------
-        # TENTAR USAR GOLPE
-        # -----------------------------------
+        #fluxo ao tentar usar golpe
         if escolha == 0:
             golpes = monstro.get_golpes()
 
             golpes_disponiveis = [g for g in golpes if g.get_usos() > 0]
 
             if len(golpes_disponiveis) == 0:
-                continue  # tenta outra ação
+                continue
 
             golpe = random.choice(golpes_disponiveis)
 
@@ -513,28 +522,27 @@ def Turno_Monstro(monstro):
 
             if random.random() <= chance:
                 dano = golpe.get_danoBase()
+
                 defendido = Jogador.receber_dano(dano)
-                golpe.usar()  # reduz uso
+                golpe.usar()  # reduz uso do golpe
                 if defendido>dano:
                     print(f"O golpe acertou! Mas você defendeu todo o dano!")
                 else:
                     print(f"O golpe acertou! Você recebeu {dano-defendido} de dano!")
             else:
                 golpe.usar()
-                print("❌ O golpe errou!")
+                print("O golpe errou!")
 
-            return  # fim do turno
+            return
 
-        # -----------------------------------
-        # TENTAR USAR MAGIA
-        # -----------------------------------
+        #Fluxo aotentar usar magia
         if escolha == 1:
             magias = monstro.get_magias()
 
             magias_disponiveis = [m for m in magias if m.get_mana() <= monstro.get_mana()]
 
             if len(magias_disponiveis) == 0:
-                continue  # tenta outra ação
+                continue
 
             magia = random.choice(magias_disponiveis)
 
@@ -555,15 +563,16 @@ def Turno_Monstro(monstro):
                     print(f"A magia acertou! Você recebeu {dano-defendido} de dano!")
                 
             else:
-                print("❌ A magia errou!")
+                print("A magia errou!")
 
-            return  # Fim do turno
+            return
 
     # Se chegou aqui, não conseguiu fazer nada → PASSA O TURNO
     print(f"{monstro.get_nome()} não conseguiu agir e passou o turno.")
     monstro.set_mana(monstro.get_mana() + 15)
     print("🔵 O monstro recuperou 15 de mana.")
 #endregion Ações Monstro
+
 #region Batalha
 def Gerar_Sequencia_Monstros():
     # cria uma cópia da lista de monstros aleatória e sem repetir
@@ -609,7 +618,7 @@ def Menu_Agir(monstro):
             print("Digite apenas números.")
 
 def Batalha(monstro):
-    print(f"\n🔥 Um {monstro.get_nome()} apareceu!")
+    print(f"\nUm {monstro.get_nome()} apareceu!")
 
     while Jogador.get_vida() > 0 and monstro.get_vida() > 0:
 
@@ -666,6 +675,7 @@ def Iniciar_Campanha():
             return
 
     print("\n🎉 PARABÉNS! Você venceu as 3 batalhas e completou a campanha!")
+
 Iniciar_Campanha()
 #endregion Batalha
 

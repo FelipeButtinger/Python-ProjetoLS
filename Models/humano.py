@@ -34,8 +34,6 @@ class Humano(Entidade):
             f"Nome: {self.nome}\n"
             f"Vida: {self.vida}\n"
             f"Mana: {self.mana}\n"
-            f"Nível: {self.nivel}\n"
-            f"Dinheiro: {self.dinheiro}"
         )
     
     def get_full_info(self):

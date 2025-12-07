@@ -31,4 +31,7 @@ class Entidade:
 
     def receber_dano(self, dano_recebido):
         self.vida = self.vida-dano_recebido
+
+    def recuperar_mana_basico(self):
+        return 0
 # endregion Class Entidade
